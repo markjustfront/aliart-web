@@ -1,0 +1,9 @@
+# Not part of the site
+research/
+shots/
+*.py
+*.sh
+*.html.bak
+.DS_Store
+Thumbs.db
+CNAME
