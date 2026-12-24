@@ -38,7 +38,10 @@ p{margin:0 0 1em}
 /* header */
 .site-header{position:sticky;top:0;z-index:50;background:rgba(243,236,227,.88);backdrop-filter:saturate(140%) blur(10px);-webkit-backdrop-filter:saturate(140%) blur(10px);border-bottom:1px solid var(--line)}
 .header-in{display:flex;align-items:center;justify-content:space-between;height:var(--header-h);gap:16px}
-.brand{display:flex;align-items:baseline;text-decoration:none;font-family:var(--serif);font-style:italic;font-size:1.8rem;line-height:1;letter-spacing:.01em;color:var(--ink)}
+.brand{display:flex;align-items:baseline;gap:.35em;text-decoration:none;font-family:var(--serif);line-height:1}
+.brand-name{font-size:1.2rem;color:var(--ink-soft);font-weight:400}
+.brand-sub{font-style:italic;color:var(--clay);font-size:1.95rem}
+.brand-dot{color:var(--brass);font-size:1.3rem}
 .nav{display:none;gap:28px}
 .nav a{text-decoration:none;font-size:.82rem;letter-spacing:.16em;text-transform:uppercase;color:var(--ink-soft);padding:6px 0;border-bottom:1px solid transparent}
 .nav a:hover{color:var(--ink);border-bottom-color:var(--brass)}
@@ -64,8 +67,9 @@ p{margin:0 0 1em}
 /* hero */
 .hero{padding:40px 0 56px}
 .hero-in{display:grid;gap:36px}
-.hero-title{font-size:clamp(4.6rem,20vw,9.5rem);line-height:.9;font-style:italic;margin:.05em 0 .05em;letter-spacing:-.005em}
-.hero-by{font-family:var(--serif);font-style:italic;font-size:1.45rem;color:var(--clay);margin:0 0 1.1em}
+.hero-title{font-size:clamp(5.2rem,23vw,10.5rem);line-height:.88;display:flex;flex-direction:column;margin:.05em 0 .3em}
+.hero-ariadna{font-size:.42em;line-height:1.1;letter-spacing:.01em;color:var(--ink-soft)}
+.hero-title em{font-style:italic;color:var(--clay);margin-left:.04em}
 .hero-lead{font-size:1.1rem;color:var(--ink-soft);max-width:34ch}
 .hero-cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}
 .hero-media{position:relative;padding:0 0 14% 18%}
@@ -128,7 +132,9 @@ p{margin:0 0 1em}
 /* footer */
 .site-footer{padding:40px 0 calc(32px + env(safe-area-inset-bottom));border-top:1px solid var(--line)}
 .footer-in{display:flex;flex-direction:column;align-items:center;gap:10px;text-align:center}
-.footer-brand{font-family:var(--serif);font-style:italic;font-size:1.7rem;margin:0}
+.footer-brand{font-family:var(--serif);font-size:1.7rem;margin:0;display:flex;align-items:baseline;gap:.35em}
+.footer-brand .brand-name{font-size:.72em}
+.footer-brand .brand-sub{font-size:1.1em}
 .footer-credit{margin:8px 0 0}
 .footer-credit a{font-size:.72rem;letter-spacing:.3em;color:var(--ink-soft);text-decoration:none}
 .footer-credit a:hover{color:var(--ink)}
